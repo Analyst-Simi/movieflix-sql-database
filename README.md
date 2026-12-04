@@ -50,5 +50,9 @@ Foreign keys connect the tables (for example, `movie.genre_id` references `genre
 
 ## 👩‍💻 Author
 **Simi Dubey**
+
 Aspiring Data Analyst | SQL • Excel • Python • Power BI
-📧 your-email@gmail.com
+
+📧 apna-asli-email@gmail.com
+
+🔗 [GitHub](https://github.com/Analyst-Simi)
