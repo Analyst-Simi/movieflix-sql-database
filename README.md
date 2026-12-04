@@ -53,6 +53,6 @@ Foreign keys connect the tables (for example, `movie.genre_id` references `genre
 
 Aspiring Data Analyst | SQL • Excel • Python • Power BI
 
-📧 apna-asli-email@gmail.com
+📧 simidubey162004@gmail.com
 
 🔗 [GitHub](https://github.com/Analyst-Simi)
